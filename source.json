@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.2.1，同时保留最近 5 个版本。IPA 仍从 GitHub Releases 下载。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.8，保留最近 5 个版本，IPA 直接从 GitHub Releases 下载。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,50 +14,40 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.2.1, 3.3.0, 3.3.1, 3.3.2, 3.4.0，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.8, 3.8.7, 3.8.6, 3.4.0, 3.3.2，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.1",
-          "buildVersion": "30201",
-          "date": "2026-12-26T14:14:30Z",
-          "localizedDescription": "APL TV 3.2.1 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.2.1/apl-tv-ios.ipa",
-          "size": 23764646,
+          "version": "3.8.8",
+          "buildVersion": "30808",
+          "date": "2026-12-29T02:35:54Z",
+          "localizedDescription": "APL TV 3.8.8 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-ios.ipa",
+          "size": 24198708,
           "minOSVersion": "16.0",
-          "sha256": "ed776a8d85e2f800786357ce6dd472154d5230aac3fc684a1259edc8d6af29bb"
+          "sha256": "26e6927e2894ceb59f7d64a0e50c43cb98c4e12db83aae29f175a0b4bbd16c0f"
         },
         {
-          "version": "3.3.0",
-          "buildVersion": "30300",
-          "date": "2026-12-26T15:04:20Z",
-          "localizedDescription": "APL TV 3.3.0 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.3.0/apl-tv-ios.ipa",
-          "size": 23766979,
+          "version": "3.8.7",
+          "buildVersion": "30807",
+          "date": "2026-12-29T00:02:47Z",
+          "localizedDescription": "APL TV 3.8.7 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.7/apl-tv-ios.ipa",
+          "size": 24192466,
           "minOSVersion": "16.0",
-          "sha256": "dd33fff3e5b69d465a95487a3a241ea1f9a1bc208614d52bd5cd1465337e553b"
+          "sha256": "69ceafdfa5e2daf3d41a4c50f22273216c2d036fbb41b62acc87ea1d3d17eae0"
         },
         {
-          "version": "3.3.1",
-          "buildVersion": "30301",
-          "date": "2026-12-26T17:35:56Z",
-          "localizedDescription": "APL TV 3.3.1 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.3.1/apl-tv-ios.ipa",
-          "size": 23769712,
+          "version": "3.8.6",
+          "buildVersion": "30806",
+          "date": "2026-12-28T19:45:33Z",
+          "localizedDescription": "APL TV 3.8.6 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.6/apl-tv-ios.ipa",
+          "size": 24161612,
           "minOSVersion": "16.0",
-          "sha256": "cee255c7d27be90e74d97b4f6ecb9a867f36356c79a7a50cba7cc7970193ad17"
-        },
-        {
-          "version": "3.3.2",
-          "buildVersion": "30302",
-          "date": "2026-12-26T18:11:02Z",
-          "localizedDescription": "APL TV 3.3.2 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.3.2/apl-tv-ios.ipa",
-          "size": 23774273,
-          "minOSVersion": "16.0",
-          "sha256": "2c1d7b92f9e9a549374b8c3f52e39a5e140adc03265fe8c48e20ecf95188197e"
+          "sha256": "4457f74284bd7511b13a61a19423cc4e0a955b5eae38e531413be8b8e0010c54"
         },
         {
           "version": "3.4.0",
@@ -68,6 +58,16 @@
           "size": 23780493,
           "minOSVersion": "16.0",
           "sha256": "253e18180ec2b339263a69c8053803d04300950d74dff84ba01f2c9131dcb085"
+        },
+        {
+          "version": "3.3.2",
+          "buildVersion": "30302",
+          "date": "2026-12-26T18:11:02Z",
+          "localizedDescription": "APL TV 3.3.2 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.3.2/apl-tv-ios.ipa",
+          "size": 23774273,
+          "minOSVersion": "16.0",
+          "sha256": "2c1d7b92f9e9a549374b8c3f52e39a5e140adc03265fe8c48e20ecf95188197e"
         }
       ]
     }
