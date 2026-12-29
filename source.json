@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.9，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.10，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.9, 3.8.8, 3.8.7, 3.8.6, 3.8.5，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.10, 3.8.9, 3.8.8, 3.8.7, 3.8.6，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.10",
+          "buildVersion": "30810",
+          "date": "2026-12-29T17:02:16Z",
+          "localizedDescription": "APL TV 3.8.10 fixes a problem of 3.8.9 for everyone signed in to an APL TV account.\nFixes\n· Signed in to an APL TV account, a movie or an episode could not be left with Back, and the place where you stopped was not kept. This came with 3.8.9. Sorry about that, and thanks to @williamoconnorme, who found it (#257).\n· Press Back again to stop: the second press now counts as long as the bar is on the screen. After 3 seconds, it only hid the bar.\n· Channels in Live TV as a list (#255, thanks adalbertovpf): coming back from the Guide, the picture goes back to its box and no longer sits behind the names.\n· Continue Watching goes on to the next episode when you mark the one it waits on as watched.\nNew\n· Android TV, Google TV, phones and tablets: an Update Now button. When the APL TV app itself is old, the window that says so can now download the new one and install it. Android asks you to confirm, and Play Protect may show its own warning.\n· The README has new pictures and everything the last versions brought.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.10/apl-tv-ios.ipa",
+          "size": 24224610,
+          "minOSVersion": "16.0",
+          "sha256": "a311d168f150aa32fe0533695045e7f9e1c0f7be4201dbbb93006c69eb045ab4"
+        },
         {
           "version": "3.8.9",
           "buildVersion": "30809",
@@ -58,16 +68,6 @@
           "size": 24161612,
           "minOSVersion": "16.0",
           "sha256": "4457f74284bd7511b13a61a19423cc4e0a955b5eae38e531413be8b8e0010c54"
-        },
-        {
-          "version": "3.8.5",
-          "buildVersion": "30805",
-          "date": "2026-12-28T18:16:08Z",
-          "localizedDescription": "APL TV 3.8.5 fixes what you reported since 3.8.4. Thank you for the reports and the screenshots!\nFixes\n· Live channels that never start (#246, thanks Sokratisss7): some providers' addresses don't say that they are an HLS stream, and their pieces were refused to the system's player. APL TV now notices it and passes the whole channel through its helper, on iPhone, iPad, Samsung, LG and computers.\n· One line per channel, again (#247, thanks yoannbertheau89100-lgtm, whose full list of names made this possible): versions named (EXCLUS), (DOUBLE AUDIO), (MULTI AUDIO), (50 FPS) or FHD++ join their channel, and \"US\" and \"USA\" count as one country. The title lines that some providers put between channels are no longer taken for channels.\n· A long pause no longer jumps back to live (#248, thanks Upper2810): when the TV stops APL TV's helper to free memory, the paused channel goes on from where you left it.\n· APL TV's own channels in your language (#249, thanks Upper2810): the ones it makes by itself (Comedy, Family, Christmas and the others) keep to your profile's language.\n· Versions (#250, thanks CapyMako): your playlists' copies show at once, your addons and providers are added as they answer, and the version you choose is kept.\n· A phone held sideways (#251, thanks ahmeddouha44): the player's title, time, buttons and menus are a third bigger.\niPhone and iPad: install the new file\n\nOn an iPhone or an iPad, the pages do not update by themselves: install apl-tv-ios.ipa below over yours to get these changes. You keep everything.\nLG\n\nThe long pause also needs the new .ipk. With the Homebrew Channel it installs by itself when you leave APL TV. Otherwise, install the one below over yours. The rest comes by itself.\nAndroid…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.5/apl-tv-ios.ipa",
-          "size": 24160062,
-          "minOSVersion": "16.0",
-          "sha256": "c71cde8697c91d6d3ba934b75f79547df46346bfb7fdf52b5923a6ddd5e808c1"
         }
       ]
     }
