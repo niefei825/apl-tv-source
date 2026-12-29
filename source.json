@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.13，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.14，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.13, 3.8.12, 3.8.10, 3.8.9, 3.8.8，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.14, 3.8.13, 3.8.12, 3.8.10, 3.8.9，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.14",
+          "buildVersion": "30814",
+          "date": "2026-12-29T23:30:24Z",
+          "localizedDescription": "APL TV 3.8.14 makes Multiview steadier and brings the subtitle files of your media server.\nFixes\n· Android: a channel your provider closes every minute or so no longer stops. It is asked for again before the picture runs out, in Multiview and on its own (#223, thanks paulosantosnovosistema-blip).\n· Samsung TVs from 2023 (Tizen 7): Multiview asks the TV for its second video place, as Samsung's own example does. If your TV refuses it, Multiview works as before (#223).\n· Samsung TVs: a Multiview channel closed by your provider comes back in about 2 seconds, instead of about 17.\n· Android TV boxes with a slow disk: APL TV starts lighter.\n· The message shown when an update is ready says what's new again. In 3.8.13 it showed the name of a file, and it was our mistake.\nNew\n· Plex, Jellyfin and Emby: the subtitle files kept beside a video are in the Subtitles menu, with their language, and come on by themselves by your settings (#259, thanks arthurzherebitskiy-max).\n· Android remotes with a Menu key: it opens the quick settings over a video, and the menu of what is selected everywhere else (#223).\nGood to know\n· Android phones, tablets, Android TV, Google TV and Fire TV: use the Update Now button, or install the new .apk. The channel fix, the lighter start and the Menu key are in the app itself.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.14/apl-tv-ios.ipa",
+          "size": 24238259,
+          "minOSVersion": "16.0",
+          "sha256": "6d41f801e504bcd90def1d655e0bb0cc36d5ad21577e762c5b6ee0b52a8ca1a5"
+        },
         {
           "version": "3.8.13",
           "buildVersion": "30813",
@@ -58,16 +68,6 @@
           "size": 24225765,
           "minOSVersion": "16.0",
           "sha256": "342282a9bf73ef5db1152a1042482df3fd8f18041fbc4ae79113fe3aaf4e5b50"
-        },
-        {
-          "version": "3.8.8",
-          "buildVersion": "30808",
-          "date": "2026-12-29T02:35:54Z",
-          "localizedDescription": "APL TV 3.8.8 makes the page of a title lighter, and fixes what you reported on GitHub and Reddit in the last two days. Thank you all!\nNew\n· A lighter page for each movie and series (Reddit, thanks cheeky4monkey): Play, then every button on one line. Versions and Trailer keep their words, the others are round with their sign, and the name of the one you are on shows under it. On a phone, the names are always there. If you prefer the words as before: Settings > Display > Appearance > Title Page Buttons.\n· Choose the stream of a match (#227, thanks fireming20-wq): when a Stremio addon gives several streams for a live channel or a match, the player has a Versions button that lists them.\nFixes\n· Big playlists get their new movies and series again: with a very big playlist, or in Light Mode, only the channels were read again by themselves. The movies and series are now read once a day (every 3 days for a big playlist in Light Mode).\n· Linux and Mac update by themselves (#252, thanks janvitos): the update was downloaded and never used. Install this version once, the next ones come alone.\n· Gamepads in the Flatpak (#253, thanks janvitos): a controller is now seen, on a Steam Deck too.\n· The picture stays in sight behind the player's Settings (#223, thanks paulosantosnovosistema-blip): with Reduce Motion or in Light Mode, a menu hid the whole video.\n· Samsung: APL TV waits for its helper when it is slow to start, instead of starting it twice.\n· An old helper that can't read the new movies of a big playlist now says so, with what to do.\nMac and Linux: install the new file once\n\nInstall the file of your computer below over yours: it is what makes the next updates come by themselves. You keep everything.\niPhone and iPad: install the new file…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-ios.ipa",
-          "size": 24198708,
-          "minOSVersion": "16.0",
-          "sha256": "26e6927e2894ceb59f7d64a0e50c43cb98c4e12db83aae29f175a0b4bbd16c0f"
         }
       ]
     }
