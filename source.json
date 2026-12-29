@@ -14,7 +14,7 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.8, 3.8.7, 3.8.6, 3.4.0, 3.3.2，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.8, 3.8.7, 3.8.6, 3.8.5, 3.8.4，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
@@ -50,24 +50,24 @@
           "sha256": "4457f74284bd7511b13a61a19423cc4e0a955b5eae38e531413be8b8e0010c54"
         },
         {
-          "version": "3.4.0",
-          "buildVersion": "30400",
-          "date": "2026-12-26T22:14:45Z",
-          "localizedDescription": "APL TV 3.4.0 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.4.0/apl-tv-ios.ipa",
-          "size": 23780493,
+          "version": "3.8.5",
+          "buildVersion": "30805",
+          "date": "2026-12-28T18:16:08Z",
+          "localizedDescription": "APL TV 3.8.5 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.5/apl-tv-ios.ipa",
+          "size": 24160062,
           "minOSVersion": "16.0",
-          "sha256": "253e18180ec2b339263a69c8053803d04300950d74dff84ba01f2c9131dcb085"
+          "sha256": "c71cde8697c91d6d3ba934b75f79547df46346bfb7fdf52b5923a6ddd5e808c1"
         },
         {
-          "version": "3.3.2",
-          "buildVersion": "30302",
-          "date": "2026-12-26T18:11:02Z",
-          "localizedDescription": "APL TV 3.3.2 官方 iOS IPA。",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.3.2/apl-tv-ios.ipa",
-          "size": 23774273,
+          "version": "3.8.4",
+          "buildVersion": "30804",
+          "date": "2026-12-28T16:40:55Z",
+          "localizedDescription": "APL TV 3.8.4 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.4/apl-tv-ios.ipa",
+          "size": 24152061,
           "minOSVersion": "16.0",
-          "sha256": "2c1d7b92f9e9a549374b8c3f52e39a5e140adc03265fe8c48e20ecf95188197e"
+          "sha256": "489848db13cf2f8d9d22a1bd223774b734aa7d423a9f9ebaa584d9a5cf9c66d7"
         }
       ]
     }
