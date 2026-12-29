@@ -1,0 +1,36 @@
+{
+  "name": "APL TV SideStore Source",
+  "subtitle": "APL TV iOS IPA 源（非官方托管）",
+  "description": "由 Knikt/APL-TV 的 v2.5.9 Release IPA 生成。源文件仅做目录与元数据托管；IPA 仍从 GitHub Releases 下载。",
+  "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
+  "website": "https://github.com/Knikt/APL-TV",
+  "tintColor": "#2563EB",
+  "featuredApps": [
+    "com.knikt.apltv"
+  ],
+  "apps": [
+    {
+      "name": "APL TV",
+      "bundleIdentifier": "com.knikt.apltv",
+      "developerName": "Knikt",
+      "subtitle": "APL TV for iPhone / iPad",
+      "localizedDescription": "APL TV 的 iOS 安装包。当前条目对应 GitHub Release v2.5.9；安装后可由 SideStore 重新签名。",
+      "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
+      "tintColor": "#2563EB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.5.9",
+          "buildVersion": "20509",
+          "date": "2026-12-24T00:00:00Z",
+          "localizedDescription": "APL TV v2.5.9 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v2.5.9/apl-tv-ios.ipa",
+          "size": 21784263,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "sourceURL": "https://niefei825.github.io/apl-tv-source/source.json"
+}
