@@ -75,17 +75,22 @@ def main():
             break
         page += 1
 
-    added = []
+    # 只处理版本号最新的 MAX_VERSIONS 个候选，避免每次运行都去下载历史版本的 IPA。
+    candidates = []
     for release in releases:
         if release.get("draft") or release.get("prerelease"):
             continue
-        tag = release.get("tag_name", "")
         asset = next((a for a in release.get("assets", []) if a.get("name") == ASSET_NAME), None)
         if not asset:
             continue
-        key = version_key(tag)
+        key = version_key(release.get("tag_name", ""))
         if key is None:
             continue
+        candidates.append((key, release, asset))
+    candidates.sort(key=lambda item: item[0], reverse=True)
+    candidates = candidates[:MAX_VERSIONS]
+
+    for key, release, asset in candidates:
         version = ".".join(str(n) for n in key)
         if version in existing:
             continue
@@ -101,7 +106,6 @@ def main():
             "minOSVersion": "16.0",
             "sha256": digest,
         }
-        added.append(version)
         print(f"Added {version} ({existing[version]['buildVersion']}), {expected_size} bytes, {digest}")
 
     ordered = sorted(existing.values(), key=lambda v: version_key(v["version"]), reverse=True)
