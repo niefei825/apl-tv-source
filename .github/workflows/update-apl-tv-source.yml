@@ -1,0 +1,51 @@
+name: Update APL TV source
+
+on:
+  release:
+    types: [published]
+  schedule:
+    # 每 30 分钟检查一次；Release 事件也会立即触发
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-apl-tv-source
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update source.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: Knikt/APL-TV
+          BUNDLE_ID: com.knikt.apltv
+          MAX_VERSIONS: "5"
+        run: python3 update_source.py
+
+      - name: Validate JSON
+        run: python3 -m json.tool source.json >/dev/null
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- source.json; then
+            echo "source.json is already up to date."
+            exit 0
+          fi
+          git add source.json
+          git commit -m "chore: update APL TV source"
+          git push
