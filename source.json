@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.7，同时保留 3.8.6。IPA 仍从 GitHub Releases 下载。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.8，同时保留最近版本。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.7 与 3.8.6，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.8、3.8.7、3.8.6，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.8",
+          "buildVersion": "30808",
+          "date": "2026-12-29T02:35:54Z",
+          "localizedDescription": "APL TV 3.8.8 官方 iOS IPA。",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.8/apl-tv-ios.ipa",
+          "size": 24198708,
+          "minOSVersion": "16.0",
+          "sha256": "26e6927e2894ceb59f7d64a0e50c43cb98c4e12db83aae29f175a0b4bbd16c0f"
+        },
         {
           "version": "3.8.7",
           "buildVersion": "30807",
