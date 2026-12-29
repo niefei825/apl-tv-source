@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.12，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.13，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.12, 3.8.10, 3.8.9, 3.8.8, 3.8.7，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.13, 3.8.12, 3.8.10, 3.8.9, 3.8.8，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.13",
+          "buildVersion": "30813",
+          "date": "2026-12-29T22:11:57Z",
+          "localizedDescription": "APL TV 3.8.13 fixes three things you reported on Reddit.\nFixes\n· Android TVs in Light Mode: the bar no longer comes over a movie by itself each minute. It did since 3.8.7, and it was our mistake.\n· Multiview: a second channel that said your provider allows fewer videos, when it allows more. Some providers only let in certain player names. The main video used the right one, the other channels didn't.\n· Multiview and Live TV: a channel your provider closes every minute or so keeps coming back, instead of stopping after the fifth time (#223, thanks paulosantosnovosistema-blip).\n· Stalker and MAC portals: TV serials filed among the movies are where they should be. They are in Series, with all their episodes, and the new ones of the day.\n· Stalker and MAC portals: a movie or an episode the portal's server refuses is asked again under other players' names, and the one that works is kept. Samsung, LG, iPhone, iPad and computers.\n· Send a Report right when it happens: in Multiview, hold OK. In the player, turn its button on in Settings > Playback > Player Buttons (#223).\n· Big playlists on a TV with little memory: the titles you started, liked or chose for a kids profile stay at hand, as the ones of My List do.\nGood to know\n· Android phones, tablets, Android TV, Google TV and Fire TV: use the Update Now button, or install the new .apk, to get the whole Multiview fix.\n· Mac: the app itself is still the one of 3.8.10, and it gets this version by itself. The new Mac app follows as soon as it is built.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.13/apl-tv-ios.ipa",
+          "size": 24236097,
+          "minOSVersion": "16.0",
+          "sha256": "20a5c853e14b1b33781f58f2466e48a9e1383cdd3939289e294e09a03f15eaf2"
+        },
         {
           "version": "3.8.12",
           "buildVersion": "30812",
@@ -58,16 +68,6 @@
           "size": 24198708,
           "minOSVersion": "16.0",
           "sha256": "26e6927e2894ceb59f7d64a0e50c43cb98c4e12db83aae29f175a0b4bbd16c0f"
-        },
-        {
-          "version": "3.8.7",
-          "buildVersion": "30807",
-          "date": "2026-12-29T00:02:47Z",
-          "localizedDescription": "APL TV 3.8.7 is made of what you asked for on GitHub, on Reddit and by mail. Thank you all!\nNew\n· OK on an episode shows it first: the page goes up to its top for that episode, with Play, Versions and the rest. OK again plays it, so you can now pick the version of any episode. To play at once as before: Settings > Playback > OK on an Episode.\n· LG: the Magic Remote's pointer works everywhere: posters, menus, channels, the player, Search and the TV Guide. Hold OK for a menu, use the wheel to scroll, and a Back button shows at the top left.\n· Back, Play and Forward: three buttons under the timeline of a movie, and around Pause in Live TV, for your remote. Off at first: Settings > Playback > Player Buttons.\n· The player (#223, thanks paulosantosnovosistema-blip): Left in the channel list opens the categories beside it, and Left once more opens Go To, with every page of APL TV. A Settings button can be added to the bar, and the clock can go against the edge of the screen.\n· Multiview on foldables and tablets (#223): One Above the Other uses the whole screen when the device is held sideways.\n· Order of the Tabs (Reddit, thanks Wieczor19): Settings > Display. Your Jellyfin, Emby or Plex tab can come first.\n· Your server's libraries (Reddit): a row in its tab, each one opens all its titles.\n· One Source Only (#250, thanks CapyMako): in Versions, search one playlist or one addon alone.\nFixes\n· Versions finds copies under another name (#250): \"Les nouvelles aventures de Lucky Luke\" is now with \"The New Adventures of Lucky Luke\".\n· A skip after a long pause (#248, thanks Upper2810): the bar stays on the moment you paused, and a skip past what was kept uses your provider's replay, or says why it goes back to live.…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.7/apl-tv-ios.ipa",
-          "size": 24192466,
-          "minOSVersion": "16.0",
-          "sha256": "69ceafdfa5e2daf3d41a4c50f22273216c2d036fbb41b62acc87ea1d3d17eae0"
         }
       ]
     }
