@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.8，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.9，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.8, 3.8.7, 3.8.6, 3.8.5, 3.8.4，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.9, 3.8.8, 3.8.7, 3.8.6, 3.8.5，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.9",
+          "buildVersion": "30809",
+          "date": "2026-12-29T14:50:45Z",
+          "localizedDescription": "APL TV 3.8.9 is about slow lines, long pauses and what you reported on GitHub in the last two days. Thank you all!\nNew\n· Keep a long pause on a USB drive (#248, thanks Upper2810): on Samsung and LG, a paused channel can be kept on the drive your recordings go to, up to an hour. Useful for 4K channels, which fill the TV's own memory in about two minutes. Settings > Playback > Live TV > Keep the Pause on a USB Drive.\n· The posters on the whole screen (#84, thanks Hitesh04444): when the categories are in a column on the left of Movies and Series, the column can step aside when you reach the posters. Left on the first poster brings it back. Settings > Display > Hide the Column on the Posters.\nFixes\n· Slow lines on LG and Samsung: on a slow connection, a channel or a stream with several qualities could stay on the loading wheel. It now opens in its lightest quality, then goes up by itself. Seen working on an LG G5 at 512 kb/s and 1 Mb/s.\n· Pause of live TV on a slow line: it failed after 20 seconds, and Play did nothing while it was getting ready. Play now works at once.\n· The channel list over a bright picture (#255, thanks adalbertovpf): its background is darker, so the names can be read.\n· Channels that stop every minute or so (#246, thanks Sokratisss7): some providers change the key in the address of each piece of a channel, and the player lost its place. These addresses now stay the same for the player.\n· The Guide on a phone (#254, thanks niefei825): a swipe to the side walks through the hours, also with the phone held sideways.\n· Your Channels in the profile's language (#249, thanks Upper2810): titles from a playlist that doesn't say its language are checked too. In English outside the United States, the channel is called Football Documentaries.…",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.9/apl-tv-ios.ipa",
+          "size": 24225765,
+          "minOSVersion": "16.0",
+          "sha256": "342282a9bf73ef5db1152a1042482df3fd8f18041fbc4ae79113fe3aaf4e5b50"
+        },
         {
           "version": "3.8.8",
           "buildVersion": "30808",
@@ -58,16 +68,6 @@
           "size": 24160062,
           "minOSVersion": "16.0",
           "sha256": "c71cde8697c91d6d3ba934b75f79547df46346bfb7fdf52b5923a6ddd5e808c1"
-        },
-        {
-          "version": "3.8.4",
-          "buildVersion": "30804",
-          "date": "2026-12-28T16:40:55Z",
-          "localizedDescription": "APL TV 3.8.4 brings the live channels of your Stremio addons, a Glass Guide, and the player's buttons where you want them.\nNew\n· Live channels of your Stremio addons (#227, thanks fireming20-wq): their channels and matches are in Live TV, Search and Sports. When a link stops, the next one is tried. Refresh the playlist once to see them.\n· Sports: the channels' logos on the match cards and in the banner. Thanks to @fofmbarros, who wrote it (#243)!\n· Large Pictures (#239, thanks Upper2810): the channel you stay on plays inside its own picture, and OK opens it in full screen.\n· Glass Guide (#245, thanks domino151931-coder): Settings > TV Guide > Glass Guide. The cells become clear glass over the channel that plays.\n· Arrange the Buttons (#223, thanks paulosantosnovosistema-blip): Settings > Playback > Player Buttons. Move the player's buttons on a picture of the bar, or drag them on your phone.\n· The clock over the video: three sizes, white or three shades of gray.\n· Voice search on Fire TV (#84, thanks Hitesh04444): the microphone in Search opens Fire TV's keyboard, which writes what you say.\nFixes\n· Channels named in Arabic, Russian, Greek, Chinese, Korean and other alphabets: with \"Group HD, FHD and 4K\" on, different channels could end up on one line, and some seemed to be missing. Each one has its own line again.\n· Channels without a name: two of them in one category could stop the list of channels from opening. They are now called \"Channel\" and their number.\n· The settings page of a Stremio playlist did not open.\n· Android: the app could close at its first opening after an update.\n· Accounts and TV guides: once in a while our servers left a request without an answer. This is fixed on our side, with nothing to install.\niPhone and iPad: install the new file…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.4/apl-tv-ios.ipa",
-          "size": 24152061,
-          "minOSVersion": "16.0",
-          "sha256": "489848db13cf2f8d9d22a1bd223774b734aa7d423a9f9ebaa584d9a5cf9c66d7"
         }
       ]
     }
