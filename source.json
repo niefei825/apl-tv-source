@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.10，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.12，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.10, 3.8.9, 3.8.8, 3.8.7, 3.8.6，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.12, 3.8.10, 3.8.9, 3.8.8, 3.8.7，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.12",
+          "buildVersion": "30812",
+          "date": "2026-12-29T20:55:14Z",
+          "localizedDescription": "APL TV 3.8.12 is about videos that stop or don't start, and it comes straight from your reports. It also has everything planned for 3.8.11, which never came out.\nFixes\n· Multiview: a video that freezes opens again by itself, and the others keep playing (#223, thanks paulosantosnovosistema-blip). If it doesn't come back, it says so, with a Try Again button. Android can also accept one video too many and show nothing of it: APL TV now switches to another decoder.\n· Windows and Linux: providers with an old kind of secure connection now play (#221, thanks imsherryhere-alt). They gave ERR_SSL_VERSION_OR_CIPHER_MISMATCH.\n· Samsung: a channel should now stay in its small window in Live TV as a list (#255, thanks adalbertovpf). If yours still fills the screen, write it there.\n· The screen saver waits for the end of a trailer, and so does Turn the Screen Off When Idle (#258, thanks heeeedi). On Samsung, the TV's own screen saver stays away while a video plays.\n· Stalker and MAC portals: a portal that goes down no longer leaves your list incomplete. APL TV asks again later, and gets the missing movies and series.\n· Multiview: the channels of a Stalker or MAC portal should now play in every tile.\n· A mouse or a pointer that trembles no longer brings the bar over a movie.\n· Android: changing the permission to install apps is no longer reported as a crash.\nNew\n· Simkl and Trakt: the next episode of a show you follow in their other apps waits in Continue Watching, when your playlists or your addons have it.\nGood to know\n· Android phones, tablets, Android TV and Google TV: use the Update Now button, or install the new .apk, to get the whole Multiview fix.\n· Linux: install this version again to get the secure connection fix.…",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.12/apl-tv-ios.ipa",
+          "size": 24233127,
+          "minOSVersion": "16.0",
+          "sha256": "cb7f22bd21f0afbd4911599dbce2f39bd26e82a808d732017c2f3a9f1d87c351"
+        },
         {
           "version": "3.8.10",
           "buildVersion": "30810",
@@ -58,16 +68,6 @@
           "size": 24192466,
           "minOSVersion": "16.0",
           "sha256": "69ceafdfa5e2daf3d41a4c50f22273216c2d036fbb41b62acc87ea1d3d17eae0"
-        },
-        {
-          "version": "3.8.6",
-          "buildVersion": "30806",
-          "date": "2026-12-28T19:45:33Z",
-          "localizedDescription": "APL TV 3.8.6 fixes two problems you reported right after 3.8.5. Thank you for the quick reports!\nFixes\n· A movie you continue on a computer (#122, thanks Zuti8664): an .mkv movie goes straight to where you were. Before, the player read the whole file from its beginning up to there, so with a slow server the picture never came, and a short cut in the connection could end the movie. This is for Windows, macOS, Linux and APL TV Web.\n· Live channels that never start on iPhone and iPad (#246, thanks Sokratisss7): when a provider refuses a channel's pieces to the system's player, APL TV now looks for the reason as soon as the channel opens. It used to wait 12 seconds. On Samsung and LG, it looks after 8 seconds.\niPhone and iPad: install the new file\n\nOn an iPhone or an iPad, the pages do not update by themselves: install apl-tv-ios.ipa below over yours to get this change. You keep everything.\nmacOS and Linux\n\nThe fix comes by itself. For movies with Dolby sound, download the new version below too.\nAndroid, Samsung and LG\n\nNothing to install, this version comes by itself. If you skipped 3.8.4 on Android, install apl-tv-android.apk below over yours: it has a fix for the first opening after an update. If you skipped 3.8.5 on LG without the Homebrew Channel, install the .ipk below: a long pause needs it.\nGoogle Play Protect\n\nOn Google TV, Android TV with Google and Android phones, Play Protect can show \"Harmful app blocked\" for apl-tv-android.apk. It is a false positive, and we have asked Google to review it. To install it, choose More details, then Install anyway. Fire TV has no Play Protect and is not affected.\nDownload…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.6/apl-tv-ios.ipa",
-          "size": 24161612,
-          "minOSVersion": "16.0",
-          "sha256": "4457f74284bd7511b13a61a19423cc4e0a955b5eae38e531413be8b8e0010c54"
         }
       ]
     }
