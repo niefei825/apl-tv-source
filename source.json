@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.14，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.15，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.14, 3.8.13, 3.8.12, 3.8.10, 3.8.9，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.15, 3.8.14, 3.8.13, 3.8.12, 3.8.10，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.8.15",
+          "buildVersion": "30815",
+          "date": "2026-12-30T00:53:01Z",
+          "localizedDescription": "APL TV 3.8.15 fixes Your Channels in full screen, LG TVs that closed again and again with a big playlist, and makes the TV Guide follow your finger on a phone.\nFixes\n· Your Channels play full screen again. Opened from its card, a channel could stay at the size of the card (#260, thanks Upper2810).\n· LG TVs with a very big playlist: APL TV could close again and again, soon after its start. It kept too many titles in the TV's memory. A TV with little memory that closed twice in a day now keeps fewer of them there, and still finds the others.\n· Android: a channel your provider sends half a minute at a time no longer stops, nor shows the last seconds twice, in Multiview and on its own (#223, thanks paulosantosnovosistema-blip).\n· Samsung TVs from 2023 (Tizen 7), three or four videos in Multiview: if a new video stops the others, APL TV closes it, says so on its tile, and the others go on (#223). Samsung gives its TVs two places for a video, so more than two may not work on yours.\nNew\n· The TV Guide on a phone: the hours follow your finger, keep going when you let go, and stop on a half hour (#254, thanks niefei825).\nGood to know\n· LG: if APL TV closes before it can update itself, install the new .ipk over it.\n· Android phones, tablets, Android TV, Google TV and Fire TV: use the Update Now button, or install the new .apk. The channel fix is in the app itself.\n· iPhone and iPad: install the new .ipa.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-ios.ipa",
+          "size": 24242622,
+          "minOSVersion": "16.0",
+          "sha256": "31f6822c2d1534a190bb43f6334d54f3e6fcfabd88258a5e34a32f76e16ef673"
+        },
         {
           "version": "3.8.14",
           "buildVersion": "30814",
@@ -58,16 +68,6 @@
           "size": 24224610,
           "minOSVersion": "16.0",
           "sha256": "a311d168f150aa32fe0533695045e7f9e1c0f7be4201dbbb93006c69eb045ab4"
-        },
-        {
-          "version": "3.8.9",
-          "buildVersion": "30809",
-          "date": "2026-12-29T14:50:45Z",
-          "localizedDescription": "APL TV 3.8.9 is about slow lines, long pauses and what you reported on GitHub in the last two days. Thank you all!\nNew\n· Keep a long pause on a USB drive (#248, thanks Upper2810): on Samsung and LG, a paused channel can be kept on the drive your recordings go to, up to an hour. Useful for 4K channels, which fill the TV's own memory in about two minutes. Settings > Playback > Live TV > Keep the Pause on a USB Drive.\n· The posters on the whole screen (#84, thanks Hitesh04444): when the categories are in a column on the left of Movies and Series, the column can step aside when you reach the posters. Left on the first poster brings it back. Settings > Display > Hide the Column on the Posters.\nFixes\n· Slow lines on LG and Samsung: on a slow connection, a channel or a stream with several qualities could stay on the loading wheel. It now opens in its lightest quality, then goes up by itself. Seen working on an LG G5 at 512 kb/s and 1 Mb/s.\n· Pause of live TV on a slow line: it failed after 20 seconds, and Play did nothing while it was getting ready. Play now works at once.\n· The channel list over a bright picture (#255, thanks adalbertovpf): its background is darker, so the names can be read.\n· Channels that stop every minute or so (#246, thanks Sokratisss7): some providers change the key in the address of each piece of a channel, and the player lost its place. These addresses now stay the same for the player.\n· The Guide on a phone (#254, thanks niefei825): a swipe to the side walks through the hours, also with the phone held sideways.\n· Your Channels in the profile's language (#249, thanks Upper2810): titles from a playlist that doesn't say its language are checked too. In English outside the United States, the channel is called Football Documentaries.…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.9/apl-tv-ios.ipa",
-          "size": 24225765,
-          "minOSVersion": "16.0",
-          "sha256": "342282a9bf73ef5db1152a1042482df3fd8f18041fbc4ae79113fe3aaf4e5b50"
         }
       ]
     }
