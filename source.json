@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.8.15，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.0，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.8.15, 3.8.14, 3.8.13, 3.8.12, 3.8.10，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.0, 3.8.15, 3.8.14, 3.8.13, 3.8.12，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.9.0",
+          "buildVersion": "30900",
+          "date": "2026-12-30T13:11:33Z",
+          "localizedDescription": "APL TV 3.9 fills the screen with wide movies and old shows, shows how many people share a torrent, and uses less memory on TVs that have little. Every report you sent was read for this version.\nNew\n· Zoom to Fill, in Picture Size. A wide movie or an old 4:3 show fills the screen without being stretched; its edges are cut. LG, Android, computers and phones. On a Samsung TV it only appears when the TV's player can crop the picture.\n· How many people share a torrent, next to each version (#263, thanks uixify1).\n· Supporter: one payment, both apps. The page now says what it adds to APL TV and to APL Launcher.\nFixes\n· TVs with little memory: APL TV uses less of it. Only the language you use is loaded, a second big playlist no longer adds to the first one in memory, and guides are read one at a time. When APL TV closes twice on such a TV with Light Mode off, it offers to turn it on.\n· Samsung. A channel slow to start is no longer opened twice. Coming back to APL TV waits for the TV's player before opening the channel again. A channel that only has 4K in its name no longer uses the 4K mode each time.\n· Samsung: when a part of APL TV can't start, it now says so and tells you what to do (#262, thanks Sokratisss7).\n· Subtitle files on Plex, Jellyfin and Emby: \"could not be downloaded\" could come back for every file after a while (#259, thanks uixify1).\n· MAG portals: a video that is missing from the provider's server is said at once, instead of after two minutes (#261, thanks parth-bhaidani91).\n· Android: Multiview opens channels whose address says .ts but that send HLS. The app itself starts lighter.…",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.0/apl-tv-ios.ipa",
+          "size": 24259250,
+          "minOSVersion": "16.0",
+          "sha256": "10e381679a8abd784a1ad72baf2e19fb1e30951e56b3b915a15d3a71bbe832e5"
+        },
         {
           "version": "3.8.15",
           "buildVersion": "30815",
@@ -58,16 +68,6 @@
           "size": 24233127,
           "minOSVersion": "16.0",
           "sha256": "cb7f22bd21f0afbd4911599dbce2f39bd26e82a808d732017c2f3a9f1d87c351"
-        },
-        {
-          "version": "3.8.10",
-          "buildVersion": "30810",
-          "date": "2026-12-29T17:02:16Z",
-          "localizedDescription": "APL TV 3.8.10 fixes a problem of 3.8.9 for everyone signed in to an APL TV account.\nFixes\n· Signed in to an APL TV account, a movie or an episode could not be left with Back, and the place where you stopped was not kept. This came with 3.8.9. Sorry about that, and thanks to @williamoconnorme, who found it (#257).\n· Press Back again to stop: the second press now counts as long as the bar is on the screen. After 3 seconds, it only hid the bar.\n· Channels in Live TV as a list (#255, thanks adalbertovpf): coming back from the Guide, the picture goes back to its box and no longer sits behind the names.\n· Continue Watching goes on to the next episode when you mark the one it waits on as watched.\nNew\n· Android TV, Google TV, phones and tablets: an Update Now button. When the APL TV app itself is old, the window that says so can now download the new one and install it. Android asks you to confirm, and Play Protect may show its own warning.\n· The README has new pictures and everything the last versions brought.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.10/apl-tv-ios.ipa",
-          "size": 24224610,
-          "minOSVersion": "16.0",
-          "sha256": "a311d168f150aa32fe0533695045e7f9e1c0f7be4201dbbb93006c69eb045ab4"
         }
       ]
     }
