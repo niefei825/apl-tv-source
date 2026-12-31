@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.7，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.8，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.7, 3.9.5, 3.9.4, 3.9.3, 3.9.2，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.8, 3.9.7, 3.9.5, 3.9.4, 3.9.3，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.9.8",
+          "buildVersion": "30908",
+          "date": "2026-12-31T14:15:29Z",
+          "localizedDescription": "APL TV 3.9.8 sorts Settings from scratch: short pages, Appearance at the top with the big themes in pictures, and the technical choices apart, in Expert. Your Stremio or Nuvio account now comes in with a code.\nNew\n· Settings, sorted: one short page for each subject (Home and Tabs, Live TV, TV Guide, Movies and Series, Languages and Subtitles, Playback, Sports, Profiles), with what people change every day first. The fine details are in Expert, and at the end of their own page.\n· Appearance is at the top of Settings. Grand Cinema and Space Station are its first two rows, each with its picture: OK puts one on, OK again takes it off. The colors, the glass, the cards and the text size come right after.\n· Find a Setting: type a word and go straight to the setting.\n· Addons: a page of its own in Settings. Sign In to Stremio or Sign In to Nuvio shows a code: scan it, sign in on your phone, and the addons of your account come by themselves. Also offered on Home when APL TV is still empty.\nGood to know\n· Nothing you chose is lost: your settings keep their values, only their place changed. If you can't find one, use Find a Setting.\n· A few names changed: Theme is now Background (the plain colors), and Reduce Motion is inside Animations.\n· Samsung, LG, Android, Fire TV, Windows, Mac and Linux: if you already have 3.9.0 or newer, there is nothing to install. APL TV gets this version by itself: close it and open it again.\n· iPhone and iPad: install the new .ipa.\n· In a web browser: reload the page.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.8/apl-tv-ios.ipa",
+          "size": 24387926,
+          "minOSVersion": "16.0",
+          "sha256": "5cefbd34dac33150c2c66b12d9e0016f4a3bcfd8e46b463f7d0d8acc332948b3"
+        },
         {
           "version": "3.9.7",
           "buildVersion": "30907",
@@ -58,16 +68,6 @@
           "size": 24273419,
           "minOSVersion": "16.0",
           "sha256": "80e3c7700ea3fa19db5cabfcef90a267f149ca58814472b4b22773724403cd00"
-        },
-        {
-          "version": "3.9.2",
-          "buildVersion": "30902",
-          "date": "2026-12-30T17:39:09Z",
-          "localizedDescription": "APL TV 3.9.2 brings what you asked for since 3.9.1, and repairs the Windows installer.\nNew\n· Find Subtitles Online (Settings > Playback, off until you turn it on): when a movie or an episode has no subtitles in your language, APL TV looks on OpenSubtitles and in your Stremio subtitle addons, and turns on the best match (#267, thanks uixify1). Your subtitle addons now also show in the player's Subtitles menu.\n· Order of the Versions (Settings > Addons > Your Addons): keep the order of your Stremio addons, or sort their versions by quality, seeders or size (#268, thanks uixify1).\n· The version you picked, for the next episodes: when the addon you used has no close version for an episode, APL TV now looks for the closest one in all your addons, instead of going back to a lower quality (#269, thanks uixify1).\nFixes\n· Windows: the installer could stop with \"The process cannot access the file\" when APL TV was installing its own update at the same moment. Only one installer works at a time now, and if a file is in use, the version you have stays whole.\n· Samsung: the HDR mark follows the version that plays, also for the \"DV | HDR\" ones (#265, thanks uixify1).\n· Adding a playlist, a portal or a media server: an address pasted after a start already typed (http://http://...) is put right.\nGood to know\n· Samsung, LG, Android, Fire TV, Windows, Mac and Linux: if you already have 3.9.0 or 3.9.1, there is nothing to install. APL TV gets this version by itself: close it and open it again.\n· Windows, if the installer showed that error: close APL TV, then install this version over it. Your playlists and settings stay.\n· iPhone and iPad: install the new .ipa.\n· In a web browser: reload the page.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.2/apl-tv-ios.ipa",
-          "size": 24268624,
-          "minOSVersion": "16.0",
-          "sha256": "d3de4240a8b3a45ceae4927e430916a9a8f36b8484e61964263d57443940ee5c"
         }
       ]
     }
