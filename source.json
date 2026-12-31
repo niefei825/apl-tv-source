@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.3，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.4，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,21 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.3, 3.9.2, 3.9.1, 3.9.0, 3.8.15，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.4, 3.9.3, 3.9.2, 3.9.1, 3.9.0，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.9.4",
+          "buildVersion": "30904",
+          "date": "2026-12-31T11:24:32Z",
+          "localizedDescription": "APL TV 3.9.4 keeps your forced subtitles, finds a category by its name, and fixes timeshift after a night in standby.\nNew\n· Find a Category (Settings › Display › Countries and Categories): type a word and see every matching category of Live TV, Movies and Series, whatever its country, then hide or show them all at once (#271, thanks janvitos).\n· Forced Subtitles Only (Settings › Playback › Languages and Subtitles): when the sound is already in your language, only the signs and what is said in another one (#273, thanks Upper2810).\n· Timeshift on the drive only: with Keep the Pause on a USB Drive, Automatic Timeshift never uses the TV's own memory any more (#276, thanks Upper2810).\nFixes\n· Forced subtitles: a forced track you choose stays chosen for the next episodes. APL TV used to come back to the full one (#273).\n· After a night in standby: no more screen saver as soon as the TV comes back on, Automatic Timeshift stops about 3 minutes after nobody watches any more, and Back to Live works again (#275, thanks Upper2810).\n· A channel's own subtitles could be chosen on Android and never appeared. They are drawn now, and on Samsung too.\n· Multiview on Samsung: a channel refused by your provider no longer takes the place of the first one. On a device that restarted during Multiview, APL TV opens one channel fewer for two weeks (#223, thanks paulosantosnovosistema-blip).\n· Portals (MAG): when a video's link says \"not found\", APL TV tries the other addresses the portal gives for it (#261). This one isn't confirmed yet: tell us if it helps.\n· Stremio addons on a free host that sleeps: their channels stay in Live TV, and APL TV asks again after a minute.\n· Android TV with little memory: after a stop for lack of memory, APL TV keeps fewer titles at once for ten days.…",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.4/apl-tv-ios.ipa",
+          "size": 24291096,
+          "minOSVersion": "16.0",
+          "sha256": "bf38d0f9d6de79dca980f463263c5916d853e5da13877c65d6596a49c03935dc"
+        },
         {
           "version": "3.9.3",
           "buildVersion": "30903",
@@ -58,16 +68,6 @@
           "size": 24259250,
           "minOSVersion": "16.0",
           "sha256": "10e381679a8abd784a1ad72baf2e19fb1e30951e56b3b915a15d3a71bbe832e5"
-        },
-        {
-          "version": "3.8.15",
-          "buildVersion": "30815",
-          "date": "2026-12-30T00:53:01Z",
-          "localizedDescription": "APL TV 3.8.15 fixes Your Channels in full screen, LG TVs that closed again and again with a big playlist, and makes the TV Guide follow your finger on a phone.\nFixes\n· Your Channels play full screen again. Opened from its card, a channel could stay at the size of the card (#260, thanks Upper2810).\n· LG TVs with a very big playlist: APL TV could close again and again, soon after its start. It kept too many titles in the TV's memory. A TV with little memory that closed twice in a day now keeps fewer of them there, and still finds the others.\n· Android: a channel your provider sends half a minute at a time no longer stops, nor shows the last seconds twice, in Multiview and on its own (#223, thanks paulosantosnovosistema-blip).\n· Samsung TVs from 2023 (Tizen 7), three or four videos in Multiview: if a new video stops the others, APL TV closes it, says so on its tile, and the others go on (#223). Samsung gives its TVs two places for a video, so more than two may not work on yours.\nNew\n· The TV Guide on a phone: the hours follow your finger, keep going when you let go, and stop on a half hour (#254, thanks niefei825).\nGood to know\n· LG: if APL TV closes before it can update itself, install the new .ipk over it.\n· Android phones, tablets, Android TV, Google TV and Fire TV: use the Update Now button, or install the new .apk. The channel fix is in the app itself.\n· iPhone and iPad: install the new .ipa.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.8.15/apl-tv-ios.ipa",
-          "size": 24242622,
-          "minOSVersion": "16.0",
-          "sha256": "31f6822c2d1534a190bb43f6334d54f3e6fcfabd88258a5e34a32f76e16ef673"
         }
       ]
     }
