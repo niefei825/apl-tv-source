@@ -1,7 +1,7 @@
 {
   "name": "APL TV SideStore Source",
   "subtitle": "APL TV iOS 源（非官方托管）",
-  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.4，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
+  "description": "由 Knikt/APL-TV 官方 Release IPA 生成；当前最新为 3.9.7，保留最近 5 个版本，每个版本都附带官方更新与修复说明。",
   "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
   "website": "https://github.com/Knikt/APL-TV",
   "tintColor": "#2563EB",
@@ -14,11 +14,31 @@
       "bundleIdentifier": "com.knikt.apltv",
       "developerName": "Knikt",
       "subtitle": "APL TV for iPhone / iPad",
-      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.4, 3.9.3, 3.9.2, 3.9.1, 3.9.0，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
+      "localizedDescription": "APL TV 是一款播放你自己播放列表的播放器。当前源包含官方 Release 3.9.7, 3.9.5, 3.9.4, 3.9.3, 3.9.2，每个版本可查看官方更新与修复内容，安装后可由 SideStore 重新签名。",
       "iconURL": "https://niefei825.github.io/apl-tv-source/icon.png",
       "tintColor": "#2563EB",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "3.9.7",
+          "buildVersion": "30907",
+          "date": "2026-12-31T13:39:43Z",
+          "localizedDescription": "APL TV 3.9.7 plays the trailers of a row one after another, reads your playlists again by itself as it should, keeps a recording going when the USB drive goes away for a moment, and fixes what you reported on 3.9.4.\nNew\n· Trailers One After Another: when a trailer ends in a row, or on a page of covers, the next title plays its own, until the end of the row. Any key stops it, and titles without a trailer are passed. Off at first: Settings › Playback › Trailers (#277, thanks Upper2810).\nFixes\n· Automatic Refresh of a playlist: it waited for 45 quiet seconds, so it never came if you start a channel as soon as APL TV opens and turn the TV off after. A playlist that is late is now read again as soon as APL TV opens, or a few seconds after a video ends, and also when APL TV stayed open or in the background. Never while a video plays. With a very big playlist the channels come first, the movies and series a little later (thanks New-Fox1838 on Reddit).\n· Screen saver during a trailer: APL TV's own doesn't come between two trailers that follow one another, and Samsung's is now told every minute to stay away while something plays (#277, thanks Upper2810).\n· Recording with the TV off: when the TV cut the USB drive for a moment, the recording ended for good. It now waits for the drive, goes on in the same file until its planned end, and Recordings tells you how many minutes are missing. While the TV really sleeps, nothing can be recorded (#275, thanks Upper2810).\n· Forced Subtitles Only is now inside Settings › Playback › Languages and Subtitles, and it shows with Automatic too (#273, thanks Upper2810).\n· Computer and web: the mouse disappears with the player's bar after a few seconds, and comes back as soon as you move it (#122, thanks Zuti8664).…",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.7/apl-tv-ios.ipa",
+          "size": 24298819,
+          "minOSVersion": "16.0",
+          "sha256": "1bace37b866072b3b570ecfbcf2698bc08236f73f47aaf73c94b1bde1894ee20"
+        },
+        {
+          "version": "3.9.5",
+          "buildVersion": "30905",
+          "date": "2026-12-31T12:49:03Z",
+          "localizedDescription": "APL TV 3.9.5 keeps a recording going when the USB drive goes away for a moment, and fixes what you reported on 3.9.4.\nFixes\n· Recording with the TV off: when the TV cut the USB drive for a moment, the recording ended for good. It now waits for the drive, goes on in the same file until its planned end, and Recordings tells you how many minutes are missing. While the TV really sleeps, nothing can be recorded (#275, thanks Upper2810).\n· Forced Subtitles Only is now inside Settings › Playback › Languages and Subtitles, and it shows with Automatic too (#273, thanks Upper2810).\n· Computer and web: the mouse disappears with the player's bar after a few seconds, and comes back as soon as you move it (#122, thanks Zuti8664).\n· TV guide on Samsung and LG: the guide of your provider could be lost or mixed up when APL TV updated itself while reading it (#276, thanks Upper2810).\n\nThe recording was tested with a simulated drive that goes away and comes back, not on a TV yet: tell us how it goes on yours.\nGood to know\n· Samsung, LG, Android, Fire TV, Windows, Mac and Linux: if you already have 3.9.0 or newer, there is nothing to install. APL TV gets this version by itself: close it and open it again.\n· LG, Mac and Linux: for the recording and the guide, install the new version too (on LG, from the Homebrew Channel).\n· iPhone and iPad: install the new .ipa.\n· In a web browser: reload the page.\n· Mac: the new Mac app follows as soon as it is built.",
+          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.5/apl-tv-ios.ipa",
+          "size": 24295382,
+          "minOSVersion": "16.0",
+          "sha256": "f1006d028525f9ebf0f06630a6be5fb28b67837a9df3ef9037c947792273fd3a"
+        },
         {
           "version": "3.9.4",
           "buildVersion": "30904",
@@ -48,26 +68,6 @@
           "size": 24268624,
           "minOSVersion": "16.0",
           "sha256": "d3de4240a8b3a45ceae4927e430916a9a8f36b8484e61964263d57443940ee5c"
-        },
-        {
-          "version": "3.9.1",
-          "buildVersion": "30901",
-          "date": "2026-12-30T15:32:37Z",
-          "localizedDescription": "APL TV 3.9.1 fixes four things you reported since 3.9.0.\nFixes\n· Mouse and LG's Magic Remote: in full screen, moving the pointer over a channel could change it without a click. It no longer does.\n· Samsung: the HDR mark now shows in the player even when the title's name doesn't say HDR (#265, thanks uixify1). It comes from the file itself, or from your Plex, Jellyfin or Emby server.\n· The Versions button was missing from the player for some movies and episodes: titles from some catalogs, addons that answer slowly, and movies from your playlist started from Continue Watching (#266, thanks uixify1).\n· Plex, Jellyfin and Emby: a subtitle file you add or remove on the server is seen the next time you open the video, without closing APL TV (#259, thanks uixify1).\nGood to know\n· Samsung, LG, Android, Fire TV, Windows, Mac and Linux: if you already have 3.9.0, there is nothing to install. APL TV gets this version by itself: close it and open it again.\n· iPhone and iPad: install the new .ipa.\n· In a web browser: reload the page.",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.1/apl-tv-ios.ipa",
-          "size": 24260849,
-          "minOSVersion": "16.0",
-          "sha256": "eae85bf23ef07924147f4969cc0a7c6a5d24d48c3499b462e283918ed8d18314"
-        },
-        {
-          "version": "3.9.0",
-          "buildVersion": "30900",
-          "date": "2026-12-30T13:11:33Z",
-          "localizedDescription": "APL TV 3.9 fills the screen with wide movies and old shows, shows how many people share a torrent, and uses less memory on TVs that have little. Every report you sent was read for this version.\nNew\n· Zoom to Fill, in Picture Size. A wide movie or an old 4:3 show fills the screen without being stretched; its edges are cut. LG, Android, computers and phones. On a Samsung TV it only appears when the TV's player can crop the picture.\n· How many people share a torrent, next to each version (#263, thanks uixify1).\n· Supporter: one payment, both apps. The page now says what it adds to APL TV and to APL Launcher.\nFixes\n· TVs with little memory: APL TV uses less of it. Only the language you use is loaded, a second big playlist no longer adds to the first one in memory, and guides are read one at a time. When APL TV closes twice on such a TV with Light Mode off, it offers to turn it on.\n· Samsung. A channel slow to start is no longer opened twice. Coming back to APL TV waits for the TV's player before opening the channel again. A channel that only has 4K in its name no longer uses the 4K mode each time.\n· Samsung: when a part of APL TV can't start, it now says so and tells you what to do (#262, thanks Sokratisss7).\n· Subtitle files on Plex, Jellyfin and Emby: \"could not be downloaded\" could come back for every file after a while (#259, thanks uixify1).\n· MAG portals: a video that is missing from the provider's server is said at once, instead of after two minutes (#261, thanks parth-bhaidani91).\n· Android: Multiview opens channels whose address says .ts but that send HLS. The app itself starts lighter.…",
-          "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.0/apl-tv-ios.ipa",
-          "size": 24259250,
-          "minOSVersion": "16.0",
-          "sha256": "10e381679a8abd784a1ad72baf2e19fb1e30951e56b3b915a15d3a71bbe832e5"
         }
       ]
     }
